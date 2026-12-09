@@ -3,4 +3,7 @@
 __pycache__/
 .ipynb_checkpoints/
 state-card*.txt
-*.md
+state-card*.md
+reflection*.md
+BACKLOG.md
+reflections/

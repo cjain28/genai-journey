@@ -1,0 +1,1 @@
+Day 3: T3 check 3/3 (wording: open-weight vs open-source). Weekly quiz 6.5/10 (weak: AI/ML/DL, prompt anatomy)

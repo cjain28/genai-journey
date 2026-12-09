@@ -1,0 +1,1 @@
+the T3 cheat sheet: closed = API, pay per token, weights private; open-weight = downloadable, host and fine-tune; check licences; HF hosts models, datasets and transformers; prototype closed, move to open for cost or privacy
