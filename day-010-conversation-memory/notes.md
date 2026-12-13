@@ -1,0 +1,5 @@
+- Model is stateless: resend history on every call
+- Context window = token limit; long chats cost more
+- Strategies: full history, sliding window (last N), summary memory, retrieval
+- Always keep the system message; trim only the rest
+- history[-n:] = last n items; keep per-user history in a DB
