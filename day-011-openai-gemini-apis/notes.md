@@ -1,0 +1,5 @@
+- API call = key + model + input + settings -> response object
+- Gemini: g.text | OpenAI: r.choices[0].message.content
+- Key in .env only, never in code or git
+- Model names expire (404): keep in one variable
+- 429/503 are temporary: retry with a limit; 404/401 are not
