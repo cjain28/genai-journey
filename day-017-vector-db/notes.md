@@ -7,3 +7,9 @@
 - FAISS L2 returns a distance, so smaller is closer (cosine is the opposite)
 - NumPy arrays must be float32 for FAISS
 ## T23 concepts (fill in after the lesson, 3 to 5 bullets in your own words)
+
+Vector DB = store embeddings, return nearest by distance
+Exact search = compare all; approximate (HNSW, IVF) = faster, slightly less accurate
+FAISS = local library; Pinecone, Chroma = databases with metadata
+L2 smaller = closer; cosine larger = closer
+Same embedding model for index and query, keep id-to-text mapping
