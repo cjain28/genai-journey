@@ -1,0 +1,2 @@
+Login help: error E4012 means the password reset link expired.
+Request a new reset link and try again.

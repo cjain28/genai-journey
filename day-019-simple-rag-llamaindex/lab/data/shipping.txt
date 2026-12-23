@@ -1,0 +1,2 @@
+Shipping: delivery takes 3 to 5 days.
+Shipping is free above 50 dollars.
